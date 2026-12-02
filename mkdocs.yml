@@ -1,6 +1,7 @@
 site_name: SYS3 Wiki Corporativa
 site_description: Documentação operacional migrada para MkDocs (projeto de migração desde Google Sites)
 site_author: SYS3
+site_url: https://wikisys3internetsuporte-bot.github.io/projectwiki/
 theme:
   name: material
   logo: assets/images/logo.png
@@ -88,3 +89,5 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com
+
+# Last CI touch: trigger redeploy
