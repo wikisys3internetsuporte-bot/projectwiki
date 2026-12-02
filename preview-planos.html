@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos e Valores - Wiki SYS3</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            color: #172b4d;
+            background-color: #ffffff;
+        }
+
+        .sidebar {
+            width: 260px;
+            background-color: #f4f5f7;
+            height: 100vh;
+            padding: 20px 0;
+            position: fixed;
+            border-right: 1px solid #dfe1e6;
+        }
+
+        .sidebar-header {
+            padding: 0 20px 20px;
+            font-weight: 600;
+            font-size: 14px;
+            color: #5e6c84;
+            border-bottom: 1px solid #dfe1e6;
+        }
+
+        .nav-item {
+            padding: 10px 20px;
+            font-size: 14px;
+            color: #172b4d;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            transition: all 0.15s ease;
+        }
+
+        .nav-item:hover {
+            background-color: #ebecf0;
+            color: #0052cc;
+        }
+
+        .nav-item.active {
+            background-color: #ebecf0;
+            color: #0052cc;
+            font-weight: 600;
+        }
+
+        .content {
+            margin-left: 260px;
+            padding: 40px 60px;
+            max-width: 900px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #172b4d;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            border-bottom: 1px solid #dfe1e6;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 24px;
+            color: #172b4d;
+        }
+
+        p {
+            font-size: 15px;
+            color: #172b4d;
+            margin-bottom: 16px;
+        }
+
+        .info-panel {
+            background-color: #deebff;
+            border-left: 3px solid #0052cc;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 4px 4px 0;
+            font-size: 14px;
+        }
+
+        .warning-panel {
+            background-color: #fffae6;
+            border-left: 3px solid #ff991f;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 4px 4px 0;
+            font-size: 14px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #dfe1e6;
+            margin: 40px 0;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+        
+        th {
+            background-color: #f4f5f7;
+            text-align: left;
+            padding: 12px 16px;
+            border-bottom: 2px solid #dfe1e6;
+            color: #5e6c84;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #dfe1e6;
+            color: #172b4d;
+        }
+        
+        tr:last-child td {
+            border-bottom: 2px solid #dfe1e6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            🏢 Wiki SYS3 Internet
+        </div>
+        <div class="nav-item">🏠 Início</div>
+        <a href="preview-cadastro.html" class="nav-item">👤 Cadastro e Contratos</a>
+        <a href="preview-planos.html" class="nav-item active">💰 Planos e Serviços</a>
+        <a href="preview-ocorrencias.html" class="nav-item">🚨 Ocorrências e OS</a>
+        <div class="nav-item">📞 Atendimento</div>
+        <div class="nav-item">🔧 Técnico</div>
+    </div>
+
+    <div class="content">
+        <h1>Planos e Serviços</h1>
+        
+        <p>Nesta página você encontra a tabela atualizada de todos os planos de internet oferecidos, as regras das promoções vigentes e os valores de serviços adicionais prestados pela SYS3.</p>
+
+        <h2>1. Planos Fixos (Normais)</h2>
+        <p><strong>Regras Gerais:</strong></p>
+        <ul>
+            <li><strong>Fidelização:</strong> Não possuem fidelização.</li>
+            <li><strong>Taxa de Ativação (Adesão):</strong> R$ 50,00.</li>
+            <li><strong>Banda:</strong> 100% de Download e 50% de Upload.</li>
+        </ul>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Plano</th>
+                    <th>Valor Padrão</th>
+                    <th>Valor com Desconto*</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>100MB</strong></td>
+                    <td>R$ 74,90</td>
+                    <td><strong>R$ 64,90</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>200MB</strong></td>
+                    <td>R$ 84,90</td>
+                    <td><strong>R$ 74,90</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>300MB</strong></td>
+                    <td>R$ 94,90</td>
+                    <td><strong>R$ 84,90</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>500MB</strong></td>
+                    <td>R$ 99,90</td>
+                    <td><strong>R$ 89,90</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>600MB</strong></td>
+                    <td>R$ 119,90</td>
+                    <td><strong>R$ 109,90</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>700MB</strong></td>
+                    <td>R$ 129,90</td>
+                    <td><strong>R$ 119,90</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="info-panel">
+            💡 <strong>Nota:</strong> O valor com desconto é aplicado exclusivamente para clientes que realizam o <strong>pagamento até a data de vencimento</strong>.
+        </div>
+
+        <h2>2. Planos Gamer</h2>
+        <p>Feitos sob medida para quem precisa de máxima performance e estabilidade para jogos e servidores.</p>
+        
+        <p><strong>Regras Gerais:</strong></p>
+        <ul>
+            <li><strong>Fidelização:</strong> Não possuem fidelização.</li>
+            <li><strong>Taxa de Ativação:</strong> R$ 50,00.</li>
+            <li><strong>Diferenciais:</strong> NAT aberto, IP Público Fixo e Banda Simétrica (<strong>100% Download e 100% Upload</strong>).</li>
+        </ul>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Plano</th>
+                    <th>Valor Mensal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>50MB</strong></td>
+                    <td>R$ 79,90</td>
+                </tr>
+                <tr>
+                    <td><strong>100MB</strong></td>
+                    <td>R$ 89,90</td>
+                </tr>
+                <tr>
+                    <td><strong>200MB</strong></td>
+                    <td>R$ 99,90</td>
+                </tr>
+                <tr>
+                    <td><strong>500MB</strong></td>
+                    <td>R$ 139,90</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Promoções e Campanhas Especiais</h2>
+        <p>As promoções podem variar conforme o mês e sofrer prorrogações. As campanhas ativas no momento possuem <strong>isenção total da Taxa de Ativação</strong>.</p>
+
+        <h3>Promoção 700MB</h3>
+        <ul>
+            <li><strong>Valor Promocional:</strong> <strong>R$ 69,90</strong> / mês.</li>
+            <li><strong>Validade do Desconto:</strong> 1 ano (12 meses).</li>
+            <li><strong>Após 1 ano:</strong> O valor retorna ao padrão da tabela normal (R$ 129,90).</li>
+        </ul>
+
+        <h3>Promoção Residencial Exclusive</h3>
+        <ul>
+            <li><strong>Público-alvo:</strong> Exclusivo para moradores do Residencial Exclusive.</li>
+            <li><strong>Benefício de Entrada:</strong> <strong>3 meses de mensalidade grátis</strong>.</li>
+            <li><strong>Plano:</strong> 600MB.</li>
+            <li><strong>Valor Promocional:</strong> <strong>R$ 79,90</strong> / mês.</li>
+            <li><strong>Validade do Desconto:</strong> 1 ano (12 meses).</li>
+            <li><strong>Após 1 ano:</strong> O valor retorna ao padrão da tabela normal (R$ 119,90).</li>
+        </ul>
+
+        <h2>4. Serviços Adicionais e Taxas</h2>
+        <p>Serviços sob demanda que podem ser solicitados pelos clientes já ativos.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Serviço</th>
+                    <th>Valor</th>
+                    <th>Regras / Observações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>IP Público Adicional</strong></td>
+                    <td><strong>R$ 50,00</strong> / mês</td>
+                    <td>Cobrado na mensalidade recorrente.</td>
+                </tr>
+                <tr>
+                    <td><strong>Transferência Externa</strong></td>
+                    <td><strong>R$ 50,00</strong></td>
+                    <td>Mudança de endereço de instalação (de um local externo a outro).</td>
+                </tr>
+                <tr>
+                    <td><strong>Transferência Interna</strong></td>
+                    <td><strong>R$ 40,00</strong></td>
+                    <td>Mudança de cômodo dentro da mesma casa ou apartamento.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="warning-panel">
+            ⚠️ <strong>Atenção sobre Transferência Interna:</strong> Caso a transferência interna consiga ser feita <strong>utilizando o mesmo cabo de fibra</strong> (sem necessidade de cabeamento novo), é possível solicitar a <strong>isenção da taxa de R$ 40,00</strong>. No entanto, essa isenção exige autorização e validação prévia da <strong>Gerência</strong>.
+        </div>
+
+        <br><br><br>
+    </div>
+</body>
+</html>

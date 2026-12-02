@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cliente - Wiki SYS3</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            color: #172b4d;
+            background-color: #ffffff;
+        }
+
+        .sidebar {
+            width: 260px;
+            background-color: #f4f5f7;
+            height: 100vh;
+            padding: 20px 0;
+            position: fixed;
+            border-right: 1px solid #dfe1e6;
+        }
+
+        .sidebar-header {
+            padding: 0 20px 20px;
+            font-weight: 600;
+            font-size: 14px;
+            color: #5e6c84;
+            border-bottom: 1px solid #dfe1e6;
+        }
+
+        .nav-item {
+            padding: 10px 20px;
+            font-size: 14px;
+            color: #172b4d;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            transition: all 0.15s ease;
+        }
+
+        .nav-item:hover {
+            background-color: #ebecf0;
+            color: #0052cc;
+        }
+
+        .content {
+            margin-left: 260px;
+            padding: 40px 60px;
+            max-width: 900px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #172b4d;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            border-bottom: 1px solid #dfe1e6;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 20px;
+            margin-top: 24px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #172b4d;
+            margin-bottom: 16px;
+        }
+
+        .image-container {
+            margin: 24px 0;
+            border: 1px solid #dfe1e6;
+            border-radius: 4px;
+            padding: 10px;
+            background-color: #f4f5f7;
+            display: inline-block;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 3px;
+            box-shadow: 0 1px 3px rgba(9, 30, 66, 0.13);
+        }
+
+        .info-panel {
+            background-color: #deebff;
+            border-left: 3px solid #0052cc;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .warning-panel {
+            background-color: #fffae6;
+            border-left: 3px solid #ff991f;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #dfe1e6;
+            margin: 40px 0;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .number-circle {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            background-color: #0052cc;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 12px;
+            line-height: 18px;
+            margin-right: 6px;
+            font-weight: bold;
+        }
+
+        /* Calculadora Proporcional Styles */
+        .calc-container {
+            max-width: 500px;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #dfe1e6;
+            margin-top: 20px;
+        }
+        .calc-container h3 {
+            margin-top: 0;
+            color: #172b4d;
+        }
+        .calc-label {
+            font-weight: 600;
+            display: block;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .calc-input, .calc-select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 2px solid #dfe1e6;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+            background-color: #fafbfc;
+        }
+        .calc-input:focus, .calc-select:focus {
+            border-color: #4c9aff;
+            outline: none;
+        }
+        .calc-button {
+            background-color: #0052cc;
+            color: white;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.2s;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .calc-button:hover {
+            background-color: #0047b3;
+        }
+        .calc-resultado {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e3fcef;
+            border-left: 4px solid #36b37e;
+            border-radius: 4px;
+            display: none;
+            font-size: 14px;
+        }
+        .nav-item.active {
+            background-color: #ebecf0;
+            color: #0052cc;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            🏢 Wiki SYS3 Internet
+        </div>
+        <div class="nav-item">🏠 Início</div>
+        <a href="preview-cadastro.html" class="nav-item active">👤 Cadastro e Contratos</a>
+        <div class="nav-item" style="padding-left: 40px; font-size: 13px; color: #0052cc; font-weight: 500;">• Cadastro (Atual)</div>
+        <a href="preview-planos.html" class="nav-item">💰 Planos e Serviços</a>
+        <a href="preview-ocorrencias.html" class="nav-item">🚨 Ocorrências e OS</a>
+        <div class="nav-item">📞 Atendimento</div>
+        <div class="nav-item">🔧 Técnico</div>
+    </div>
+
+    <div class="content">
+        <h1>Cadastro de Cliente</h1>
+        
+        <p>O processo de Cadastro de Clientes é gerenciado majoritariamente através do nosso <strong>CRM (Customer Relationship Management)</strong>, o que facilita a organização de possíveis clientes, unifica os dados e evita cancelamentos indesejados caso haja algum imprevisto que impeça a instalação.</p>
+
+        <h2>1. Pré-Cadastro via WhatsApp</h2>
+        <p>O primeiro contato com o cliente e a coleta inicial de dados ocorrem via WhatsApp.</p>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/01-mensagem-whatsapp.png" alt="Mensagem WhatsApp">
+        </div>
+
+        <p><span class="number-circle">1</span> <strong>Mensagem Padrão:</strong> Enviamos ao cliente uma mensagem pré-definida no chat contendo o link para o pré-cadastro.</p>
+        <p><span class="number-circle">2</span> <strong>Informações Complementares:</strong> Além do preenchimento do link, solicitamos diretamente pelo WhatsApp:</p>
+        <ul>
+            <li>Foto da frente e do verso do documento de identificação.</li>
+            <li>Forma de pagamento da taxa de ativação (se houver).</li>
+            <li>Data de vencimento desejada (1, 5, 12, 15, 17, 20 ou 25).</li>
+            <li>Nome da rede Wi-Fi e Senha desejados.</li>
+        </ul>
+
+        <h2>2. Preenchimento do Link pelo Cliente</h2>
+        
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/02-tela-precadastro.png" alt="Tela pré-cadastro" style="max-height: 300px; display: inline-block;">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/03-tela-precadastro-contato.png" alt="Tela contato" style="max-height: 300px; display: inline-block;">
+        </div>
+
+        <p><span class="number-circle">1</span> O cliente acessa a tela de pré-cadastro através do link recebido.</p>
+        <p><span class="number-circle">2</span> Preenche as informações de <strong>Documento de Identificação</strong>, <strong>Contato</strong> e <strong>Endereço</strong>.</p>
+        <p><span class="number-circle">3</span> Ao clicar em "Finalizar Cadastro", os dados do cliente são inseridos automaticamente no nosso CRM.</p>
+
+        <h2>3. Acesso e Gestão no CRM</h2>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/04-acesso-crm.png" alt="Acesso CRM" style="max-height: 300px;">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/05-dashboard-crm.png" alt="Dashboard CRM" style="max-height: 300px;">
+        </div>
+
+        <p><span class="number-circle">1</span> <strong>Acesso:</strong> Para acessar os cadastros, navegue pelo menu do SGP até a seção CRM e abra o <strong>Dashboard</strong>.</p>
+        <p><span class="number-circle">2</span> <strong>Status do Cliente:</strong> Acompanhamos o andamento dos cadastros pelos status. Os clientes recém-cadastrados no pré-cadastro estarão sempre no status <code>"Em análise"</code>.</p>
+        
+        <div class="info-panel">
+            <strong>💡 Outros Status Possíveis:</strong> Reprovado, Reprovado - SCP SERASA, Aguardando Contato, Tentando Contato, Análise de Viabilidade Técnica, Inviabilidade Técnica, Contrato em Prospecção e Contrato realizado no SGP.
+        </div>
+
+        <h2>4. Análise e Validação de Dados</h2>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/06-validacao-documentacao.png" alt="Validar Documento">
+        </div>
+
+        <p>Ao acessar o cadastro do cliente (Status: "Em análise"), precisamos validar as informações inseridas:</p>
+        <p><span class="number-circle">1</span> <strong>Documentação e CPF:</strong> Confirmamos se as informações inseridas batem com as fotos do documento de identificação enviadas pelo WhatsApp e realizamos a consulta de situação do CPF na base da Receita Federal.</p>
+        <p><span class="number-circle">2</span> <strong>Endereço:</strong> Verificamos e confirmamos se o endereço preenchido está correto e completo.</p>
+
+        <h2>5. Geração e Configuração do Contrato</h2>
+        <p>Após a validação bem-sucedida, seguimos para a geração do contrato.</p>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/08-gerar-contrato.png" alt="Gerar Contrato">
+        </div>
+
+        <p><span class="number-circle">1</span> Na aba Contratos, clique no botão <strong>"Cadastrar Contrato/Serviço"</strong>.</p>
+        <p><span class="number-circle">2</span> Selecione o <strong>POP</strong> correspondente.</p>
+        
+        <p>A partir desse ponto, o formulário de contrato será exibido e deve ser preenchido seguindo as regras abaixo:</p>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/09-contrato-dados-acesso.png" alt="Dados Acesso">
+        </div>
+
+        <p><span class="number-circle">1</span> <strong>Contrato:</strong> Selecione a opção <code>"SEM FIDELIZAÇÃO COMODATO"</code>.</p>
+        <p><span class="number-circle">2</span> <strong>Plano de Internet:</strong> Selecione o plano contratado.</p>
+        <p><span class="number-circle">3</span> <strong>Grupo:</strong> Escolha sempre a opção <code>"Fibra"</code>.</p>
+        <p><span class="number-circle">4</span> <strong>NAS:</strong> Preencha o campo adequadamente.</p>
+        <p><span class="number-circle">5</span> <strong>Login:</strong> Preencha sempre em <strong>minúsculo</strong>, usando o primeiro e o segundo nome do cliente.</p>
+        
+        <div class="warning-panel">
+            <strong>⚠️ Exceção de Login:</strong> Caso já exista um login idêntico, adicione os dois últimos dígitos do CPF do cliente no final.
+        </div>
+
+        <p><span class="number-circle">6</span> <strong>Senha:</strong> Preencha com a senha padrão ou solicitada.</p>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/11-contrato-dados-plano.png" alt="Dados Plano">
+        </div>
+
+        <p><span class="number-circle">1</span> <strong>Instalação:</strong> Deixe as opções <em>Qtd Parcelas, Valor, Desconto</em> e <em>Entrada</em> <strong>sempre zerados</strong>.</p>
+        <p><span class="number-circle">2</span> <strong>Portados:</strong> Selecione sempre o Banco Inter.</p>
+        <p><span class="number-circle">3</span> <strong>Forma de Cobrança:</strong> Selecione Boleto.</p>
+        <p><span class="number-circle">4</span> <strong>Formas de Entrega:</strong> Selecione sempre E-mail e SMS.</p>
+        <p><span class="number-circle">5</span> <strong>Vencimento:</strong> Selecione a data solicitada pelo cliente no WhatsApp.</p>
+        <p><span class="number-circle">6</span> <strong>Fidelidade Data Inicial:</strong> Deixe vazio (a menos que seja exceção).</p>
+        
+        <div class="info-panel">
+            <strong>💡 Dica:</strong> Caso o plano escolhido possua um desconto, deixe a informação de desconto preenchida na seção adequada.
+        </div>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/15-contrato-informacoes-adicionais.png" alt="Informações Adicionais">
+        </div>
+
+        <p><span class="number-circle">1</span> <strong>Endereços:</strong> Em Endereço de Cobrança e de Instalação, pode marcar a opção "check", pois será o mesmo endereço do cadastro principal.</p>
+        <p><span class="number-circle">2</span> <strong>Central do Assinante:</strong> Utilize o mesmo usuário e senha gerados no passo anterior para os Dados da Central.</p>
+        <p><span class="number-circle">3</span> <strong>Informações Adicionais:</strong></p>
+        <ul>
+            <li>Modo de aquisição: Selecione <strong>Comodato</strong>.</li>
+            <li>Vendedor: Selecione quem realizou a venda (se indicação de técnico, selecionar o técnico; se receptiva, colocar o seu nome/indicação).</li>
+        </ul>
+
+        <p>Após o preenchimento de todas as abas, clique em <strong>Cadastrar</strong>.</p>
+        
+        <hr>
+
+        <h2>6. Assinatura Digital do Contrato</h2>
+
+        <div class="image-container">
+            <img src="ASSETS/Cadastro-e-Contratos/Cadastro/16-contrato-digital.png" alt="Assinatura Digital">
+        </div>
+
+        <p>Antes de abrir a ocorrência e a ordem de serviço, o cliente precisa realizar a assinatura digital do contrato:</p>
+        <p><span class="number-circle">1</span> Ao clicar e abrir a plataforma de assinatura, o sistema solicitará:</p>
+        <ul>
+            <li>Uma <strong>selfie</strong>.</li>
+            <li>Uma <strong>selfie com o documento</strong> de identificação.</li>
+            <li>A <strong>assinatura</strong> diretamente na tela do celular.</li>
+        </ul>
+        <p><span class="number-circle">2</span> Após enviar esses dados, o cliente clica em <strong>Confirmar</strong> para validar o contrato.</p>
+        
+        <p>Somente após essa validação o processo segue para a <strong>criação da ocorrência</strong> e <strong>ordem de serviço</strong>.</p>
+
+        <hr>
+
+        <h2>7. Regra de Cobrança Proporcional</h2>
+        <p>É importante ficar atento à regra do proporcional na hora de definir o vencimento e passar o valor ao cliente:</p>
+        <ul>
+            <li><strong>Sem Proporcional (Isento):</strong> Se a data de vencimento for até 5 dias ou a partir de 30 dias após a data da instalação.</li>
+            <li><strong>Com Proporcional:</strong> Se a data de vencimento cair entre 6 e 29 dias após a data da instalação.</li>
+        </ul>
+
+        <div class="calc-container">
+            <h3>🧮 Calculadora de Proporcional</h3>
+            
+            <label class="calc-label" for="plano">Selecione o plano:</label>
+            <select class="calc-select" id="plano">
+                <option value="119.90">600MB – R$119,90</option>
+                <option value="99.90">500MB – R$99,90</option>
+                <option value="94.90">300MB – R$94,90</option>
+                <option value="89.90">🌽 Promo Arraiá do Hexa (600MB) – R$89,90</option>
+                <option value="84.90">200MB – R$84,90</option>
+                <option value="79.90">Plano Promocional (Antigo) – R$79,90</option>
+                <option value="74.90">100MB – R$74,90</option>
+            </select>
+
+            <label class="calc-label" for="dataInstalacao">Data da instalação:</label>
+            <input class="calc-input" type="date" id="dataInstalacao">
+
+            <label class="calc-label" for="vencimento">Dia de vencimento:</label>
+            <select class="calc-select" id="vencimento">
+                <option value="1">01</option>
+                <option value="5">05</option>
+                <option value="12">12</option>
+                <option value="15">15</option>
+                <option value="17">17</option>
+                <option value="20">20</option>
+                <option value="25">25</option>
+            </select>
+
+            <button class="calc-button" onclick="calcularProporcional()">Calcular Proporcional</button>
+
+            <div id="resultado" class="calc-resultado"></div>
+        </div>
+
+        <br><br><br>
+    </div>
+
+    <script>
+        function calcularProporcional() {
+            const planoValor = parseFloat(document.getElementById('plano').value);
+            const planoTexto = document.getElementById('plano').selectedOptions[0].text;
+            const inputData = document.getElementById('dataInstalacao').value;
+            const vencimento = parseInt(document.getElementById('vencimento').value);
+            const resultadoDiv = document.getElementById('resultado');
+
+            if (!inputData || isNaN(vencimento)) {
+                resultadoDiv.style.display = 'block';
+                resultadoDiv.style.borderLeftColor = '#ff991f';
+                resultadoDiv.style.backgroundColor = '#fffae6';
+                resultadoDiv.innerHTML = "<strong>⚠️ Preencha a data de instalação.</strong>";
+                return;
+            }
+            
+            // Ajuste de fuso para não retornar 1 dia antes
+            const dataInstalacao = new Date(inputData + 'T12:00:00');
+
+            // Definir o próximo vencimento com base na data de instalação
+            let dataVencimento = new Date(dataInstalacao.getTime());
+            dataVencimento.setDate(vencimento);
+
+            // Se o vencimento for anterior ou igual à data de instalação, vai para o próximo mês
+            if (dataVencimento <= dataInstalacao) {
+                dataVencimento.setMonth(dataVencimento.getMonth() + 1);
+            }
+
+            // Calcular dias de uso
+            const diasUso = Math.ceil((dataVencimento - dataInstalacao) / (1000 * 60 * 60 * 24));
+            
+            let valorProporcional = 0;
+            let avisoIsencao = "";
+
+            // Regra de isenção de proporcional informada
+            if (diasUso <= 5 || diasUso >= 30) {
+                valorProporcional = 0;
+                avisoIsencao = "<br><br><em>🎉 O cliente <strong>NÃO</strong> paga proporcional, pois os dias de uso (${diasUso}) se enquadram na regra de isenção (até 5 dias ou 30+ dias).</em>";
+                resultadoDiv.style.borderLeftColor = '#36b37e';
+                resultadoDiv.style.backgroundColor = '#e3fcef';
+            } else {
+                const valorDia = planoValor / 30;
+                valorProporcional = valorDia * diasUso;
+                resultadoDiv.style.borderLeftColor = '#0052cc';
+                resultadoDiv.style.backgroundColor = '#deebff';
+            }
+
+            resultadoDiv.style.display = 'block';
+            resultadoDiv.innerHTML = `
+                <strong>Resultado:</strong><br>
+                Plano: ${planoTexto}<br>
+                Instalação: ${dataInstalacao.toLocaleDateString('pt-BR')}<br>
+                Vencimento: ${dataVencimento.toLocaleDateString('pt-BR')}<br>
+                Dias de uso: <strong>${diasUso} dias</strong><br>
+                Valor proporcional: <strong>R$ ${valorProporcional.toFixed(2).replace('.', ',')}</strong>
+                ${avisoIsencao}
+            `;
+        }
+    </script>
+</body>
+</html>
