@@ -1,6 +1,6 @@
 # Cadastro
 
-Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,7 +32,7 @@ Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da059
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Cadastro
+[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3](Incio.md)# Cadastro
 
 ⚠️ ATENÇÃO ANTES DO CADASTRO! ⚠️
 
@@ -183,7 +183,7 @@ Essa ferramenta é útil para evitar erros de cálculo manual e garantir que a c
 
 # 2 - Início
 
-..../assets/images/imported/Cadastro/85a35ac8b80c974a86f5a8eeb2602efb.jpg)..../assets/images/imported/Cadastro/485c035dd07ef7fc4b168c65d9202a32.jpg)..../assets/images/imported/Cadastro/2c150116ebe0636354574c7300bc358c.jpg)Para abrir a página de cadastro, siga estas instruções passo a passo:
+....../assets/images/imported/Cadastro/85a35ac8b80c974a86f5a8eeb2602efb.jpg....../assets/images/imported/Cadastro/485c035dd07ef7fc4b168c65d9202a32.jpg....../assets/images/imported/Cadastro/2c150116ebe0636354574c7300bc358c.jpgPara abrir a página de cadastro, siga estas instruções passo a passo:
 
 * Clique na opção 'Clientes' no menu principal.
 * Selecione 'Cadastrar'.
@@ -194,7 +194,7 @@ Dependendo do tipo de cliente que você irá cadastrar, você terá a opção de
 * Pessoa Jurídica: Se você está cadastrando uma empresa, selecione 'pessoa jurídica'. Nesse caso, você precisará preencher informações empresariais, como CNPJ, razão social, endereço comercial, entre outros.
 # 3 - Contatos
 
-..../assets/images/imported/Cadastro/dd8da456ad899f77050fe50c9bd83204.jpg)Em nosso sistema, é essencial fornecer informações de contato precisas e bem organizadas, solicitamos que seja inserido o endereço de e-mail e número de telefone. Além disso, é importante especificar o tipo de número que você está fornecendo, pois cada tipo pode ter requisitos diferentes.
+....../assets/images/imported/Cadastro/dd8da456ad899f77050fe50c9bd83204.jpgEm nosso sistema, é essencial fornecer informações de contato precisas e bem organizadas, solicitamos que seja inserido o endereço de e-mail e número de telefone. Além disso, é importante especificar o tipo de número que você está fornecendo, pois cada tipo pode ter requisitos diferentes.
 
 Ao inserir o número de telefone, observe que oferecemos três opções diferentes:
 
@@ -205,13 +205,13 @@ Ao inserir o número de telefone, observe que oferecemos três opções diferent
   
 # 4 - Endereço do Cliente
 
-..../assets/images/imported/Cadastro/f59dc9544b86cdc5820833b0c4656bf4.jpg)No campo endereço, você adiciona o nome da rua do cliente e segue adicionando os demais campos. No campo de complemento são adicionados as particularidades do local, se é casa térreo ou de primeiro andar, se for um prédio, residencial ou comercial, coloca-se o seu nome, adicionando quadra, bloco e apartamento.
+....../assets/images/imported/Cadastro/f59dc9544b86cdc5820833b0c4656bf4.jpgNo campo endereço, você adiciona o nome da rua do cliente e segue adicionando os demais campos. No campo de complemento são adicionados as particularidades do local, se é casa térreo ou de primeiro andar, se for um prédio, residencial ou comercial, coloca-se o seu nome, adicionando quadra, bloco e apartamento.
 
 Uma dica: A opção de adicionar CEP ou condomínio dá o preenchimento automático de alguns campos do endereço
 
 # 5 - Observações
 
-..../assets/images/imported/Cadastro/47811c234ba0708caed6fe3ffc485c63.jpg)As observações são usadas para colocar um resumo das informações da instalação  
+....../assets/images/imported/Cadastro/47811c234ba0708caed6fe3ffc485c63.jpgAs observações são usadas para colocar um resumo das informações da instalação  
 Seguindo o padrão:  
 EQUIPAMENTOS COMODATOS,"FORMA DE PAGAMENTO", 50,00,SEM FIDELIZAÇÃO | LIVRE  
 PLANO - ...  
@@ -219,7 +219,7 @@ DATA DE VENCIMENTO...
 NOME DA REDE:  
 SENHA DA REDE:
 
-..../assets/images/imported/Cadastro/405198709cb839cc1fa03645cd6337a8.jpg)# Indicação
+....../assets/images/imported/Cadastro/405198709cb839cc1fa03645cd6337a8.jpg# Indicação
 
 EM CASOS ONDE VOCÊ RECEBE A LIGAÇÃO E REALIZA O CADASTRO.   
 ADICIONAR A INFORMAÇÃO 

@@ -1,6 +1,6 @@
 # Discord - Call Center
 
-Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,7 +32,7 @@ Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da059
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Discord - Call Center
+[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3](Incio.md)# Discord - Call Center
 
 O Prime Call Center é uma empresa que foi contratada para nos auxiliar nos atendimentos. Em caso da quantidade de atendimentos por ligação ser maior durante o horário comercial, as ligações caem para a linha onde os mesmos atendem. 
 
@@ -40,7 +40,7 @@ Eles também realizam atendimento Whatsapp nos dias e horários que a sede não 
 
 # gRUPO DO cALL CENTER NO dISCORD
 
-..../assets/images/imported/Center/019f5d56c3be9f3c2b5f096b443ca3d2.jpg)Grupo do Call Center no Discord, onde há a comunicação entre os setores. Os atendentes do Call Center abrem os chamados no sistema SGP mesmo e enviam as informações de forma padronizada no grupo para ser feita a tratativa.
+....../assets/images/imported/Center/019f5d56c3be9f3c2b5f096b443ca3d2.jpgGrupo do Call Center no Discord, onde há a comunicação entre os setores. Os atendentes do Call Center abrem os chamados no sistema SGP mesmo e enviam as informações de forma padronizada no grupo para ser feita a tratativa.
 
   
   

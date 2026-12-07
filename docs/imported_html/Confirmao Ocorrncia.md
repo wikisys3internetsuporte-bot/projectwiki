@@ -1,6 +1,6 @@
 # Confirmao Ocorrncia_
 
-Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,7 +32,7 @@ Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da059
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Confirmação AGENDAMENTO
+[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3](Incio.md)# Confirmação AGENDAMENTO
 
 ### ✅ Procedimento: Envio do Link de Confirmação de OS para Clientes
 
@@ -93,7 +93,7 @@ Olá, tudo bem?
 
 Sua ordem de serviço foi registrada com sucesso! Para confirmar o agendamento, pedimos que acesse o link abaixo, e clique em \*Confirmar Agendamento\*:
 
-https://sgp.sys3telecom.com.br/public/os/validacao/d2ee8bb3-3966-4546-a476-1f4a2ed58990/
+https:/sgp.sys3telecom.com.br/public/os/validacao/d2ee8bb3-3966-4546-a476-1f4a2ed58990/
 
 📆Data: 15/07/2025   
 ⏰Turno: Tarde   
