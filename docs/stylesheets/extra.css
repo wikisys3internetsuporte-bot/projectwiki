@@ -32,6 +32,7 @@ html, body {
   position: relative;
   z-index: 50;
 }
+.md-header { overflow: visible !important; }
 .md-header .md-logo { display:flex; align-items:center; }
 .md-logo img { height: 44px !important; width: auto !important; margin: 4px 12px !important; }
 .md-header__title { display:none !important; }
@@ -46,6 +47,7 @@ html, body {
   align-items:center;
   gap: 8px;
 }
+.md-header .md-search { z-index: 120 !important; }
 .md-search .md-search__button {
   display:inline-flex !important;
   align-items:center;
@@ -87,6 +89,8 @@ html, body {
   box-shadow: none !important;
   overflow-x: auto !important; /* allow horizontal scroll when nav is too long */
   white-space: nowrap !important;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
 }
 .md-header-nav__list {
   display:flex;
@@ -94,7 +98,8 @@ html, body {
   align-items:center;
   justify-content:flex-start;
   padding-left: 12px !important;
-  padding-right: 120px !important; /* smaller reserve for the search */
+  padding-right: 16px !important; /* small padding to avoid clipping */
+  min-width: max-content !important;
   overflow: visible !important;
 }
 .md-header-nav__link {
