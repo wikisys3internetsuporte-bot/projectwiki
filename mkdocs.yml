@@ -81,6 +81,39 @@ nav:
       - Padrão de Páginas: governanca/padrao-de-paginas.md
       - Política de Revisão: governanca/politica-de-revisao.md
       - Changelog: governanca/changelog.md
+  - Importados (HTML → MD):
+      - Visão Geral: imported_html/Incio.md
+      - Padrão: imported_html/Atendimento Chatmix.md
+      - Atendimento Presencial: imported_html/Atendimento Presencial.md
+      - Atendimento Telefônico: imported_html/Atendimento Telefnico.md
+      - Ativação de ONU: imported_html/Ativao de ONU.md
+      - Atividades: imported_html/Atividades.md
+      - Atualização de Cadastros: imported_html/Atualizao de Cadastros.md
+      - Cadastro: imported_html/Cadastro.md
+      - Chatmix: imported_html/Chatmix.md
+      - Condomínio: imported_html/Condomnio.md
+      - Confirmação de Ocorrência: imported_html/Confirmao Ocorrncia.md
+      - Contrato: imported_html/Contrato.md
+      - Cronograma de Atendimento: imported_html/Cronograma de Atendimento da Reteno.md
+      - Discord - Call Center: imported_html/Discord - Call Center.md
+      - Documentação Planilha de Análise: imported_html/Documentao  Planilha de Anlise de Oscilaes.md
+      - Informações N2: imported_html/Informaes N2.md
+      - Informações Técnicas (roteador): imported_html/Informaes Principais de configuraes de roteador.md
+      - Informações Técnicas: imported_html/Informaes Tcnicas.md
+      - Links e Monitoramento: imported_html/Links e Monitoramento.md
+      - Metas: imported_html/Metas.md
+      - Modelos e Valores: imported_html/Modelos e Valores.md
+      - Mudança de Plano: imported_html/Mudana de Plano.md
+      - Ocorrência: imported_html/Ocorrncia.md
+      - Prédios com CDOI: imported_html/Prdios com CDOI.md
+      - Promessa de Pagamento: imported_html/Promessa de Pagamento.md
+      - Qualidade de Serviço - Pesquisa: imported_html/Qualidade de Servio - Pesquisa.md
+      - Ramais: imported_html/Ramais.md
+      - Segundo ponto: imported_html/Segundo ponto.md
+      - Testes Realizados por N2: imported_html/Testes Realizados por N2.md
+      - Transferência Externa: imported_html/Transferncia Externa.md
+      - Trello: imported_html/Trello.md
+      - URA: imported_html/URA.md
 markdown_extensions:
   - admonition
   - toc:
