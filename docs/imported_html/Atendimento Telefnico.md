@@ -1,6 +1,6 @@
 # Atendimento Telefnico
 
-Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -13,7 +13,7 @@ Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)
 * [Prédios com CDOI](Prdios com CDOI.md)
 * [Contrato](Contrato.md)
 * [Ocorrência](Ocorrncia.md)
-* [Confirmação Ocorrência](Confirmao Ocorrncia .md)
+* [Confirmação Ocorrência](Confirmao Ocorrncia.md)
 * [Ativação de ONU](Ativao de ONU.md)
 * [Promessa de Pagamento](Promessa de Pagamento.md)
 * [URA](URA.md)
@@ -32,13 +32,13 @@ Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atendimento telefônico
+[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atendimento telefônico
 
 OBJETIVO :    
 Construir relacionamentos duradouros com nossos clientes, oferecendo um atendimento personalizado e de excelência.      
 Buscamos criar experiências memoráveis em cada interação, demonstrando profundo conhecimento sobre nossos produtos e soluções. Através de uma comunicação clara, eficiente e empática, buscamos entender as necessidades individuais de cada cliente e oferecer soluções personalizadas que superem suas expectativas. Nossa equipe está comprometida em resolver problemas de forma rápida e eficaz, assumindo a responsabilidade por cada atendimento e garantindo a satisfação total de nossos clientes.
 
-![](Atendimento%20Telefnico/f79e784113375dc93693c42c09f20225.jpg)### ☎️ Microsip – Atendimento Telefônico📞 O Microsip é nossa ferramenta principal para chamadas, permitindo iniciar e receber atendimentos.
+/assets/images/imported//assets/images/imported/![](/assets/images/imported/Atendimento Telefnico/f79e784113375dc93693c42c09f20225.jpg)### ☎️ Microsip – Atendimento Telefônico📞 O Microsip é nossa ferramenta principal para chamadas, permitindo iniciar e receber atendimentos.
 
 📅 Pela manhã, o sistema faz disparos automáticos de ligações relacionadas a cobranças.
 

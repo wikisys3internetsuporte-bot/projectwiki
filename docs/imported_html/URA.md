@@ -1,6 +1,6 @@
 # URA
 
-Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -13,7 +13,7 @@ Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)
 * [Prédios com CDOI](Prdios com CDOI.md)
 * [Contrato](Contrato.md)
 * [Ocorrência](Ocorrncia.md)
-* [Confirmação Ocorrência](Confirmao Ocorrncia .md)
+* [Confirmação Ocorrência](Confirmao Ocorrncia.md)
 * [Ativação de ONU](Ativao de ONU.md)
 * [Promessa de Pagamento](Promessa de Pagamento.md)
 * [URA](URA.md)
@@ -32,15 +32,15 @@ Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# URA
+[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# URA
 
-![](URA/9fb474a92acaf5eb9ef567d7d9479f9a.jpg)# Dashboard
+/assets/images/imported/![](/assets/images/imported/URA/9fb474a92acaf5eb9ef567d7d9479f9a.jpg)# Dashboard
 
 A opção de abrir os chamados da URA se encontra no dashboard do sistema. Ao clicar em cada numeração, é aberta uma nova página com o relatório.
 
 # Relatório de consulta
 
-![](URA/9b362be8dd34ee027c8f414bb0672ba0.jpg)Ao abrir a tela dos chamados da URA são abertas telas de consultas prontas. Com clientes offline
+/assets/images/imported/![](/assets/images/imported/URA/9b362be8dd34ee027c8f414bb0672ba0.jpg)Ao abrir a tela dos chamados da URA são abertas telas de consultas prontas. Com clientes offline
 
   
   

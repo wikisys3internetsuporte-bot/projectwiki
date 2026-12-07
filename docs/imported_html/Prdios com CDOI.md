@@ -1,6 +1,6 @@
 # Prdios com CDOI
 
-Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -13,7 +13,7 @@ Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)
 * [Prédios com CDOI](Prdios com CDOI.md)
 * [Contrato](Contrato.md)
 * [Ocorrência](Ocorrncia.md)
-* [Confirmação Ocorrência](Confirmao Ocorrncia .md)
+* [Confirmação Ocorrência](Confirmao Ocorrncia.md)
 * [Ativação de ONU](Ativao de ONU.md)
 * [Promessa de Pagamento](Promessa de Pagamento.md)
 * [URA](URA.md)
@@ -32,9 +32,9 @@ Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Prédios com CDOI
+[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Prédios com CDOI
 
-![](Prdios%20com%20CDOI/78b45c699224eccde422c1fe87b42415.jpg)# 🛠️ Lista de Residenciais e Edifícios com Estrutura Interna Identificada
+/assets/images/imported//assets/images/imported/![](/assets/images/imported/Prdios com CDOI/78b45c699224eccde422c1fe87b42415.jpg)# 🛠️ Lista de Residenciais e Edifícios com Estrutura Interna Identificada
 
 Utilize esta relação como referência durante o atendimento ao cliente.  
  Ela serve para verificar se já existe estrutura interna disponível no local (ex: passagem de cabos, caixas, pontos de instalação anteriores).  
