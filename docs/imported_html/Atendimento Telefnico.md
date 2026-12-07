@@ -38,7 +38,7 @@ OBJETIVO : 
 Construir relacionamentos duradouros com nossos clientes, oferecendo um atendimento personalizado e de excelência.      
 Buscamos criar experiências memoráveis em cada interação, demonstrando profundo conhecimento sobre nossos produtos e soluções. Através de uma comunicação clara, eficiente e empática, buscamos entender as necessidades individuais de cada cliente e oferecer soluções personalizadas que superem suas expectativas. Nossa equipe está comprometida em resolver problemas de forma rápida e eficaz, assumindo a responsabilidade por cada atendimento e garantindo a satisfação total de nossos clientes.
 
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento Telefnico/f79e784113375dc93693c42c09f20225.jpg)### ☎️ Microsip – Atendimento Telefônico📞 O Microsip é nossa ferramenta principal para chamadas, permitindo iniciar e receber atendimentos.
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento /assets/images/imported//assets/images/imported//assets/images/imported/Telefnico/f79e784113375dc93693c42c09f20225.jpg)### ☎️ Microsip – Atendimento Telefônico📞 O Microsip é nossa ferramenta principal para chamadas, permitindo iniciar e receber atendimentos.
 
 📅 Pela manhã, o sistema faz disparos automáticos de ligações relacionadas a cobranças.
 

@@ -40,7 +40,7 @@ Eles também realizam atendimento Whatsapp nos dias e horários que a sede não 
 
 # gRUPO DO cALL CENTER NO dISCORD
 
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Discord - Call Center/019f5d56c3be9f3c2b5f096b443ca3d2.jpg)Grupo do Call Center no Discord, onde há a comunicação entre os setores. Os atendentes do Call Center abrem os chamados no sistema SGP mesmo e enviam as informações de forma padronizada no grupo para ser feita a tratativa.
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Discord - Call /assets/images/imported//assets/images/imported//assets/images/imported/Center/019f5d56c3be9f3c2b5f096b443ca3d2.jpg)Grupo do Call Center no Discord, onde há a comunicação entre os setores. Os atendentes do Call Center abrem os chamados no sistema SGP mesmo e enviam as informações de forma padronizada no grupo para ser feita a tratativa.
 
   
   

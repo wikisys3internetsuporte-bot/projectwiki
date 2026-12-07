@@ -36,5 +36,5 @@ Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b
 
 Muitas vezes um cliente que possui cadastro conosco e possui um contrato, entra em contato conosco desejando um outro ponto de internet em outro endereço, ou em outra casa, no mesmo terreno. Nesse caso seria uma outra instalação, mas no mesmo cadastro do cliente. Seria apenas adição de um novo [contrato](Contrato.md).
 
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Segundo ponto/340cc884e08fcad0087078a5bef224f0.jpg)  
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Segundo /assets/images/imported//assets/images/imported//assets/images/imported/ponto/340cc884e08fcad0087078a5bef224f0.jpg)  
   

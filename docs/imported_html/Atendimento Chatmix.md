@@ -34,7 +34,7 @@ Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
 [![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atendimento Chatmix
 
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento Chatmix/11900f3fec7d3dc7ccaa7482e68acf7b.jpg)### 💬 Chat Mix – Atendimento via WhatsApp
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento /assets/images/imported//assets/images/imported//assets/images/imported/Chatmix/11900f3fec7d3dc7ccaa7482e68acf7b.jpg)### 💬 Chat Mix – Atendimento via WhatsApp
 
 📱 O Chat Mix é a nossa plataforma para atendimento pelo WhatsApp.
 

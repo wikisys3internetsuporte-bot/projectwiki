@@ -34,7 +34,7 @@ Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
 [![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atendimento Presencial
 
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento Presencial/efcbc2a59a58fddfcb8b76b86af9e0a1.jpg)### 🏢 Atendimento na Recepção
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento /assets/images/imported//assets/images/imported//assets/images/imported/Presencial/efcbc2a59a58fddfcb8b76b86af9e0a1.jpg)### 🏢 Atendimento na Recepção
 
 📅 Escala: Em alguns dias, um integrante do suporte interno será responsável pelo atendimento presencial na recepção. 
 
@@ -132,7 +132,7 @@ Pontos Importantes para o Atendimento ⚠️
   
   
   
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento Presencial/10f943d7fec1cd86334c87e19c46f4cb.jpg)### 🔒 Controle da Recepção
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento /assets/images/imported//assets/images/imported//assets/images/imported/Presencial/10f943d7fec1cd86334c87e19c46f4cb.jpg)### 🔒 Controle da Recepção
 
 ✅ Botões de Acesso:
 
@@ -151,7 +151,7 @@ Pontos Importantes para o Atendimento ⚠️
 🚀 Seguir esse controle mantém a organização e segurança do ambiente!
 
   
-../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento Presencial/47b4b0a5f0b286b1745ea32fe92e2de2.jpg)🎶 Playlist da Recepção 🎶
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Atendimento /assets/images/imported//assets/images/imported//assets/images/imported/Presencial/47b4b0a5f0b286b1745ea32fe92e2de2.jpg)🎶 Playlist da Recepção 🎶
 
 Temos uma playlist especialmente selecionada para tocar na recepção. Ela contém músicas calmas e agradáveis, com o objetivo de:
 
