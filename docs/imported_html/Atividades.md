@@ -1,38 +1,38 @@
 # Atividades
 
-Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.html)[WIKI SYS3](Incio.html)* [Início](Incio.html)
-* [Atendimento Telefônico](Atendimento%20Telefnico.html)
-* [Atualização de Cadastros](Atualizao%20de%20Cadastros.html)
-* [Ramais](Ramais.html)
-* [Atendimento Presencial](Atendimento%20Presencial.html)
-* [Atendimento Chatmix](Atendimento%20Chatmix.html)
-* [Chatmix](Chatmix.html)
-* [Mudança de Plano](Mudana%20de%20Plano.html)
-* [Cadastro](Cadastro.html)
-* [Metas](Metas.html)
-* [Prédios com CDOI](Prdios%20com%20CDOI.html)
-* [Contrato](Contrato.html)
-* [Ocorrência](Ocorrncia.html)
-* [Confirmação Ocorrência](Confirmao%20Ocorrncia%20.html)
-* [Ativação de ONU](Ativao%20de%20ONU.html)
-* [Promessa de Pagamento](Promessa%20de%20Pagamento.html)
-* [URA](URA.html)
-* [Segundo ponto](Segundo%20ponto.html)
-* [Trello](Trello.html)
-* [Discord - Call Center](Discord%20-%20Call%20Center.html)
-* [Informações N2](Informaes%20N2.html)
-	+ [Testes Realizados por N2](Testes%20Realizados%20por%20N2.html)
-	+ [Informações Principais de configurações de roteador](Informaes%20Principais%20de%20configuraes%20de%20roteador.html)
-	+ [Links e Monitoramento](Links%20e%20Monitoramento.html)
-	+ [Documentação – Planilha de Análise de Oscilações](Documentao%20%20Planilha%20de%20Anlise%20de%20Oscilaes.html)
-* [Condomínio](Condomnio.html)
-* [Cronograma de Atendimento da Retenção](Cronograma%20de%20Atendimento%20da%20Reteno.html)
-* [Informações Técnicas](Informaes%20Tcnicas.html)
-* [Modelos e Valores](Modelos%20e%20Valores.html)
-* [Transferência Externa](Transferncia%20Externa.html)
-* [Atividades](Atividades.html)
-* [Qualidade de Serviço - Pesquisa](Qualidade%20de%20Servio%20-%20Pesquisa.html)
-[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.html)# Atividades
+Skip to main contentSkip to navigation[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+* [Atendimento Telefônico](Atendimento Telefnico.md)
+* [Atualização de Cadastros](Atualizao de Cadastros.md)
+* [Ramais](Ramais.md)
+* [Atendimento Presencial](Atendimento Presencial.md)
+* [Atendimento Chatmix](Atendimento Chatmix.md)
+* [Chatmix](Chatmix.md)
+* [Mudança de Plano](Mudana de Plano.md)
+* [Cadastro](Cadastro.md)
+* [Metas](Metas.md)
+* [Prédios com CDOI](Prdios com CDOI.md)
+* [Contrato](Contrato.md)
+* [Ocorrência](Ocorrncia.md)
+* [Confirmação Ocorrência](Confirmao Ocorrncia .md)
+* [Ativação de ONU](Ativao de ONU.md)
+* [Promessa de Pagamento](Promessa de Pagamento.md)
+* [URA](URA.md)
+* [Segundo ponto](Segundo ponto.md)
+* [Trello](Trello.md)
+* [Discord - Call Center](Discord - Call Center.md)
+* [Informações N2](Informaes N2.md)
+	+ [Testes Realizados por N2](Testes Realizados por N2.md)
+	+ [Informações Principais de configurações de roteador](Informaes Principais de configuraes de roteador.md)
+	+ [Links e Monitoramento](Links e Monitoramento.md)
+	+ [Documentação – Planilha de Análise de Oscilações](Documentao  Planilha de Anlise de Oscilaes.md)
+* [Condomínio](Condomnio.md)
+* [Cronograma de Atendimento da Retenção](Cronograma de Atendimento da Reteno.md)
+* [Informações Técnicas](Informaes Tcnicas.md)
+* [Modelos e Valores](Modelos e Valores.md)
+* [Transferência Externa](Transferncia Externa.md)
+* [Atividades](Atividades.md)
+* [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
+[![](e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atividades
 
 Nesta página serão descritas e organizadas as atividades diárias do suporte com fluxos de atendimentos. 
 
@@ -41,7 +41,7 @@ OFFLINE
 1. Perguntar se há alguma luz vermelha nos equipamentos;
 2. Retirar os equipamentos da tomada, esperar 30 segundos e ligar novamente;
 3. Verificar se cabos estão bem encaixados no roteador (se for ONT, não pode mexer no cabo de fibra para que não haja danos;
-4. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro ou encaminhamento aos técnicos.
+4. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro ou encaminhamento aos técnicos.
 
   
 OSCILAÇÕES
@@ -57,7 +57,7 @@ Nesse tipo de chamado, precisa ser feita uma sondagem com o cliente, pois se tra
 	3. Verificar se IPV6 está endereçado tanto na parte de IPV6 WAN e IPV6 LAN (mais para os roteadores TPLink);
 	4. Reiniciar o roteador no próprio sistema para limpar o cache e estabelecer as configurações e encerrar a sessão Radius SGP para que o SGP consulte uma nova sessão o concentrador.
 
-Geralmente, realizando esse passo a passo, a conexão normaliza, mas caso não normalize, abrir chamado em [ocorrências](Ocorrncia.html) e encaminhar a ordem de serviço ao técnico.
+Geralmente, realizando esse passo a passo, a conexão normaliza, mas caso não normalize, abrir chamado em [ocorrências](Ocorrncia.md) e encaminhar a ordem de serviço ao técnico.
 
 PROBLEMAS COM JOGOS 
 
@@ -74,7 +74,7 @@ São realizados os seguintes passos:
 	2. Realizar teste de ping do roteador para o aparelho;
 4. Atribuindo DNSs públicos para a internet, forçando uma outra rota;
 5. Em caso de passar o suporte para o suporte nível 3, é importante realizar testes de ping e de traceroute para analisarem.
-6. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro ou encaminhamento aos técnicos.
+6. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro ou encaminhamento aos técnicos.
 PROBLEMAS COM PÁGINAS
 
 Os problemas com páginas são parecidos com problemas com jogos. Todos os testes relatados acima também podem ser realizados nesse tipo de suporte, não sendo necessário realizar o ping do roteador para o aparelho do cliente.
@@ -88,7 +88,7 @@ Esses procedimentos são feitos apenas por ligação telefônica, com o titular 
 1. Acessar e logar no roteador;
 2. Ir na opção de wi-fi e também na opção wi-fi>segurança;
 3. Substituir nomes da rede ou substituir senha.
-4. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro.
+4. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro.
 
 OBS: Alguns modelos não mostram a senha que está configurada, então é preciso estar atento. A dica é anotar essa senha em algum bloco de notas antes de colocar no roteador. 
 
@@ -106,7 +106,7 @@ Esse procedimento é feito apenas com o titular antigo e o novo do plano por lig
 	2. Fazer o cadastro, com o cliente passando os dados por ligação;
 3. Fazer a troca de titularidade na opção de alterar titular;
 4. Fazer a troca do login PPPOE no roteador e depois trocar no cadastro do cliente no sistema;
-5. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro.
+5. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro.
 MUDANÇA DE PLANO E TROCA DE EQUIPAMENTOS
 
 Geralmente, a troca de equipamento pode estar atrelada à mudança do plano. Depende muito de alguns fatores como por exemplo:
@@ -124,7 +124,7 @@ Segue o passo a passo:
 1. Contato e confirmação dos dados do cliente por ligação telefônica;
 2. Calcular proporcional da mensalidade, se houver necessidade;
 3. Confirmar agendamento de troca de equipamento se houver necessidade;
-4. Registrar chamados em [ocorrências](Ocorrncia.html);
+4. Registrar chamados em [ocorrências](Ocorrncia.md);
 TRANSFERÊNCIA EXTERNA E INTERNA
 
 Ambos os serviços possuem um custo. A transferência externa, que é a mudança de endereço do cliente para outro local, tem uma taxa de R$ 50,00 para ser realizada. Já a transferência interna, que seria a mudança do equipamento apenas para um outro local dentro da própria casa, tem uma taxa de R$ 40,00. De qualquer forma, o pagamento é feito no ato do serviço ao técnico, podendo ser à vista, no pix ou no cartão, crédito ou débito.
@@ -134,7 +134,7 @@ Segue o passo a passo:
 1. Contato e confirmação dos dados do cliente por ligação telefônica;
 2. Em caso de transferência externa, confirmar o endereço novo, com nome da rua, número, ponto de referência e o complemento (sendo prédio, confirmar se é bloco único ou não, e o apartamento);
 3. Confirmar a forma de pagamento da taxa;
-4. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro e para encaminhamento de ordem de serviço.
+4. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro e para encaminhamento de ordem de serviço.
 PROMESSA DE PAGAMENTO
 
 A regra da promessa, também chamado de desbloqueio por confiança, é que após 10 dias da data de vencimento, a velocidade do cliente é reduzida, caso ele não tenha pago a mensalidade. 
@@ -145,8 +145,8 @@ Funciona da seguinte forma:
 
 1. Cliente entra em contato por ligação ou whatsapp;
 2. É confirmado os dados do titular;
-3. Realizado o procedimento de acordo com a página de [promessas de pagamento](Promessa%20de%20Pagamento.html);
-4. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro.
+3. Realizado o procedimento de acordo com a página de [promessas de pagamento](Promessa de Pagamento.md);
+4. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro.
 SUPORTE OUTROS
 
 Esse tipo de chamado é tudo relacionado ao suporte que não se encaixa aos demais procedimentos citados. Um exemplo seria uma configuração específica no roteador que o cliente solicita, como criar um bloqueio de controle parental, ou deixa apenas a rede wi-fi desativada por um tempo.
@@ -178,6 +178,6 @@ Passo a passo para troca de data de vencimento:
 2. Informar datas disponíveis e realizar o cálculo proporcional;
 3. Ao finalizar, informar no grupo do "Keep-exclusão", a parcela já gerada, se houver uma com mais de 6 dias de diferença;
 4. Gerar uma parcela manual com o valor proporcional calculado
-5. Abrir chamado na página de [ocorrências](Ocorrncia.html) para registro.
+5. Abrir chamado na página de [ocorrências](Ocorrncia.md) para registro.
   
   
