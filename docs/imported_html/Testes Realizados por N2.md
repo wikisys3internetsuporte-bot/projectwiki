@@ -1,6 +1,6 @@
 # Testes Realizados por N2
 
-Skip to main contentSkip to navigation[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,7 +32,7 @@ Skip to main contentSkip to navigation[![](....../assets/images/imported/e3d5da0
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3](Incio.md)# Testes Realizados por N2
+[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3](Incio.md)# Testes Realizados por N2
 
 ### Introdução
 
@@ -49,14 +49,18 @@ Sintaxe Básica
 * [endereço]: Pode ser um nome de domínio (por exemplo, www.exemplo.com) ou um endereço IP (por exemplo, 192.168.1.1).
 
   
-....../assets/images/imported/N2/f7a44819effbc97ae1ed9c506822428f.jpgExemplos de Uso
+![](/assets/images/imported/N2/f7a44819effbc97ae1ed9c506822428f.jpg)
+
+Exemplos de Uso
 
 Ping simples:
 
 * Envia 4 pacotes para o destino e exibe o tempo de resposta.
 
   
-....../assets/images/imported/N2/89c4abdfa81ffc7f6ee050c441a1ed6a.jpg### 2. Comando tracert
+![](/assets/images/imported/N2/89c4abdfa81ffc7f6ee050c441a1ed6a.jpg)
+
+### 2. Comando tracert
 
 O que é o tracert?
 
@@ -65,12 +69,16 @@ O tracert (abreviação de traceroute) é um comando que rastreia a rota que os 
 Sintaxe Básica
 
 * [endereço]: Pode ser um nome de domínio (por exemplo, www.exemplo.com) ou um endereço IP (por exemplo, 192.168.1.1).
-....../assets/images/imported/N2/06c90e32fb045e75b2c9e71769cfc33a.jpgExemplos de Uso
+![](/assets/images/imported/N2/06c90e32fb045e75b2c9e71769cfc33a.jpg)
+
+Exemplos de Uso
 
 Tracert simples:
 
 * Exibe o caminho completo até o destino, mostrando cada hop.
-....../assets/images/imported/N2/84e43254e048b87db04b9b5b3dcd3daf.jpg## Identificação e Escalonamento de Problemas de Rota de IP
+![](/assets/images/imported/N2/84e43254e048b87db04b9b5b3dcd3daf.jpg)
+
+## Identificação e Escalonamento de Problemas de Rota de IP
 
 ### O que é um Endereço IP?
 
