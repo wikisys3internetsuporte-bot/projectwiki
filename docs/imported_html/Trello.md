@@ -1,6 +1,6 @@
 # Trello
 
-Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,16 +32,16 @@ Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Trello
+[![](..../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Trello
 
-../assets/images/imported/![](../assets/images/imported/Trello/5d3b73a72fc96f9696c697b9910eb7ab.jpg)O Trello é a ferramenta que utilizamos para organizar e gerenciar os agendamentos das ordens de serviço abertas pelas equipes de suporte técnico e financeiro.
+..../assets/images/imported/Trello/5d3b73a72fc96f9696c697b9910eb7ab.jpg)O Trello é a ferramenta que utilizamos para organizar e gerenciar os agendamentos das ordens de serviço abertas pelas equipes de suporte técnico e financeiro.
 
 📌 O que é possível fazer?  
 ✅ Acompanhar a disponibilidade de vagas na agenda.  
 ✅ Visualizar os serviços programados.  
 ❌ Para adicionar um novo agendamento, é necessário solicitar à pessoa responsável pela gestão da agenda.
 
-../assets/images/imported/![](../assets/images/imported/Trello/9454b352ec2d6258de217dcdb373f006.jpg)# Etiquetas
+..../assets/images/imported/Trello/9454b352ec2d6258de217dcdb373f006.jpg)# Etiquetas
 
 As etiquetas no Trello são utilizadas para identificar rapidamente datas atípicas e auxiliar no planejamento dos agendamentos. Veja o significado de cada uma:
 
@@ -52,7 +52,7 @@ As etiquetas no Trello são utilizadas para identificar rapidamente datas atípi
 
 Essas marcações ajudam na organização da equipe e na gestão eficiente dos agendamentos
 
-../assets/images/imported/![](../assets/images/imported/Trello/cc20f09e448395ce9ca6145420aaa00f.jpg)# dIVISÃO DE CHAMADOS
+..../assets/images/imported/Trello/cc20f09e448395ce9ca6145420aaa00f.jpg)# dIVISÃO DE CHAMADOS
 
 ☀️ Manhã: Serviços devem estar encaminhados no dia anterior para agilizar a saída dos técnicos e atender os clientes com mais eficiência.
 
@@ -60,7 +60,7 @@ Essas marcações ajudam na organização da equipe e na gestão eficiente dos a
 
 📌 Organização antecipada evita atrasos e melhora o fluxo de trabalho!
 
-../assets/images/imported/![](../assets/images/imported/Trello/1858559fe230f107cf787236cc02ecc2.jpg)## O.S Instalação/transf extern.
+..../assets/images/imported/Trello/1858559fe230f107cf787236cc02ecc2.jpg)## O.S Instalação/transf extern.
 
 Chamados desse tipo exigem atenção especial, pois podem demandar 1 técnico ou uma equipe dupla, dependendo do cenário:
 
@@ -77,7 +77,7 @@ Chamados desse tipo exigem atenção especial, pois podem demandar 1 técnico ou
 
 📌 Critério principal: Avaliar cada situação para definir a necessidade de reforço na equipe. 🚀
 
-../assets/images/imported/![](../assets/images/imported/Trello/da3c062d62f90312fc5334649dd6c38d.jpg)## o.s "chamado"
+..../assets/images/imported/Trello/da3c062d62f90312fc5334649dd6c38d.jpg)## o.s "chamado"
 
 Essas ordens de serviço geralmente são mais simples, como:  
 🔹 Troca de fonte 🔌  
