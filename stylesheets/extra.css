@@ -32,6 +32,7 @@ html, body {
   position: relative;
   z-index: 50;
 }
+.md-header { overflow: visible !important; }
 .md-header .md-logo { display:flex; align-items:center; }
 .md-logo img { height: 44px !important; width: auto !important; margin: 4px 12px !important; }
 .md-header__title { display:none !important; }
@@ -46,6 +47,7 @@ html, body {
   align-items:center;
   gap: 8px;
 }
+.md-header .md-search { z-index: 120 !important; }
 .md-search .md-search__button {
   display:inline-flex !important;
   align-items:center;
@@ -85,7 +87,10 @@ html, body {
   background: var(--sys3-nav-blue) !important;
   padding: 6px 18px !important;
   box-shadow: none !important;
-  overflow: hidden !important;
+  overflow-x: auto !important; /* allow horizontal scroll when nav is too long */
+  white-space: nowrap !important;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
 }
 .md-header-nav__list {
   display:flex;
@@ -93,7 +98,9 @@ html, body {
   align-items:center;
   justify-content:flex-start;
   padding-left: 12px !important;
-  padding-right: 210px !important; /* reserva para a busca */
+  padding-right: 16px !important; /* small padding to avoid clipping */
+  min-width: max-content !important;
+  overflow: visible !important;
 }
 .md-header-nav__link {
   color: rgba(255,255,255,0.96) !important;
@@ -103,6 +110,7 @@ html, body {
   padding: 7px 10px !important;
   border-radius: 6px !important;
   white-space: nowrap !important;
+  display: inline-block !important;
 }
 .md-header-nav__link:hover { color: var(--sys3-orange) !important; background: transparent !important; }
 .md-header-nav__link--active {
@@ -162,7 +170,7 @@ html, body {
 @media (max-width: 1000px) {
   .md-header-nav__list {
     gap: 4px;
-    padding-right: 180px !important;
+    padding-right: 90px !important;
   }
   .md-header-nav__link {
     font-size: 12px !important;

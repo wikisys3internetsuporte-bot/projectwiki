@@ -3425,6 +3425,29 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#2-comando-tracert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Comando tracert
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identificacao-e-escalonamento-de-problemas-de-rota-de-ip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identificação e Escalonamento de Problemas de Rota de IP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Identificação e Escalonamento de Problemas de Rota de IP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#o-que-e-um-endereco-ip" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3434,8 +3457,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#por-que-identificar-o-ip-de-origem" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3445,8 +3468,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#metodos-para-identificar-o-ip-de-origem" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3456,8 +3479,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#coleta-de-evidencias-com-testes-de-rede" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3467,8 +3490,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#escalonamento-para-suporte-de-nivel-3" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3478,8 +3501,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#exemplos-praticos" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3487,6 +3510,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -3608,7 +3636,7 @@
 
 
 <h1 id="testes-realizados-por-n2">Testes Realizados por N2</h1>
-<p>Skip to main contentSkip to navigation<a href="../Incio/">![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg</a><a href="../Incio/">WIKI SYS3</a>* <a href="../Incio/">Início</a>
+<p>Skip to main contentSkip to navigation<a href="../Incio/">![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg</a><a href="../Incio/">WIKI SYS3</a>* <a href="../Incio/">Início</a>
 * <a href="../Atendimento%20Telefnico/">Atendimento Telefônico</a>
 * <a href="../Atualizao%20de%20Cadastros/">Atualização de Cadastros</a>
 * <a href="../Ramais/">Ramais</a>
@@ -3640,7 +3668,7 @@
 * <a href="../Transferncia%20Externa/">Transferência Externa</a>
 * <a href="../Atividades/">Atividades</a>
 * <a href="../Qualidade%20de%20Servio%20-%20Pesquisa/">Qualidade de Serviço - Pesquisa</a>
-<a href="../Incio/">![](....../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3</a># Testes Realizados por N2</p>
+<a href="../Incio/">![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpgWIKI SYS3</a># Testes Realizados por N2</p>
 <h3 id="introducao">Introdução</h3>
 <p>Para diagnosticar problemas de conectividade na rede, os comandos ping e tracert são ferramentas essenciais. Ambos ajudam a identificar a qualidade da conexão e a rota que os dados percorrem entre o seu dispositivo e um destino específico na rede. Este documento descreve como utilizar esses comandos no Prompt de Comando do Windows.</p>
 <h3 id="1-comando-ping">1. Comando ping</h3>
@@ -3650,24 +3678,28 @@
 <ul>
 <li>[endereço]: Pode ser um nome de domínio (por exemplo, www.exemplo.com) ou um endereço IP (por exemplo, 192.168.1.1).</li>
 </ul>
-<p>....../assets/images/imported/N2/f7a44819effbc97ae1ed9c506822428f.jpgExemplos de Uso</p>
+<p><img alt="" src="/assets/images/imported/N2/f7a44819effbc97ae1ed9c506822428f.jpg" /></p>
+<p>Exemplos de Uso</p>
 <p>Ping simples:</p>
 <ul>
 <li>Envia 4 pacotes para o destino e exibe o tempo de resposta.</li>
 </ul>
-<p>....../assets/images/imported/N2/89c4abdfa81ffc7f6ee050c441a1ed6a.jpg### 2. Comando tracert</p>
+<p><img alt="" src="/assets/images/imported/N2/89c4abdfa81ffc7f6ee050c441a1ed6a.jpg" /></p>
+<h3 id="2-comando-tracert">2. Comando tracert</h3>
 <p>O que é o tracert?</p>
 <p>O tracert (abreviação de traceroute) é um comando que rastreia a rota que os pacotes de dados percorrem desde o seu dispositivo até um destino específico na rede. Ele identifica cada hop (roteador ou servidor intermediário) e mede o tempo que os pacotes levam para chegar a cada um desses hops.</p>
 <p>Sintaxe Básica</p>
 <ul>
 <li>[endereço]: Pode ser um nome de domínio (por exemplo, www.exemplo.com) ou um endereço IP (por exemplo, 192.168.1.1).
-....../assets/images/imported/N2/06c90e32fb045e75b2c9e71769cfc33a.jpgExemplos de Uso</li>
+<img alt="" src="/assets/images/imported/N2/06c90e32fb045e75b2c9e71769cfc33a.jpg" /></li>
 </ul>
+<p>Exemplos de Uso</p>
 <p>Tracert simples:</p>
 <ul>
 <li>Exibe o caminho completo até o destino, mostrando cada hop.
-....../assets/images/imported/N2/84e43254e048b87db04b9b5b3dcd3daf.jpg## Identificação e Escalonamento de Problemas de Rota de IP</li>
+<img alt="" src="/assets/images/imported/N2/84e43254e048b87db04b9b5b3dcd3daf.jpg" /></li>
 </ul>
+<h2 id="identificacao-e-escalonamento-de-problemas-de-rota-de-ip">Identificação e Escalonamento de Problemas de Rota de IP</h2>
 <h3 id="o-que-e-um-endereco-ip">O que é um Endereço IP?</h3>
 <p>Um endereço IP (Internet Protocol) é um identificador único atribuído a cada dispositivo conectado à internet ou a uma rede local. Ele permite que as informações sejam enviadas e recebidas entre dispositivos na rede. Os endereços IP podem ser dinâmicos (mudam a cada conexão) ou estáticos (permanecem os mesmos).</p>
 <h3 id="por-que-identificar-o-ip-de-origem">Por Que Identificar o IP de Origem?</h3>
