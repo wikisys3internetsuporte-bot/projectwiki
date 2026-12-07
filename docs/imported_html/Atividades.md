@@ -1,6 +1,6 @@
 # Atividades
 
-Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,7 +32,7 @@ Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atividades
+[![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Atividades
 
 Nesta página serão descritas e organizadas as atividades diárias do suporte com fluxos de atendimentos. 
 

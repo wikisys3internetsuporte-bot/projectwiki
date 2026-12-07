@@ -1,6 +1,6 @@
 # Promessa de Pagamento
 
-Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
+Skip to main contentSkip to navigation[![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)](Incio.md)[WIKI SYS3](Incio.md)* [Início](Incio.md)
 * [Atendimento Telefônico](Atendimento Telefnico.md)
 * [Atualização de Cadastros](Atualizao de Cadastros.md)
 * [Ramais](Ramais.md)
@@ -32,11 +32,11 @@ Skip to main contentSkip to navigation[![](/assets/images/imported/e3d5da0590b89
 * [Transferência Externa](Transferncia Externa.md)
 * [Atividades](Atividades.md)
 * [Qualidade de Serviço - Pesquisa](Qualidade de Servio - Pesquisa.md)
-[![](/assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Promessa de Pagamento
+[![](../assets/images/imported/e3d5da0590b89ea0dca29e7646f8336a.jpg)WIKI SYS3](Incio.md)# Promessa de Pagamento
 
-/assets/images/imported//assets/images/imported/![](/assets/images/imported/Promessa de Pagamento/ba09a53a108a062433cb7fc1469d8635.jpg)# COMO CADASTRAR ...
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Promessa de Pagamento/ba09a53a108a062433cb7fc1469d8635.jpg)# COMO CADASTRAR ...
 
-/assets/images/imported//assets/images/imported/![](/assets/images/imported/Promessa de Pagamento/c52c98a86d1b07ab499a88555d255360.jpg)# 📌 Como funciona a PROMESSA DE PAGAMENTO na Sys3
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Promessa de Pagamento/c52c98a86d1b07ab499a88555d255360.jpg)# 📌 Como funciona a PROMESSA DE PAGAMENTO na Sys3
 
 🔒 Quando ela é necessária:
 
@@ -54,14 +54,14 @@ Se o pagamento não for confirmado, a internet é reduzida novamente.
 Se o cliente pagar dentro do prazo, o sistema reconhece o pagamento e mantém a conexão ativa normalmente.
 
   
-/assets/images/imported//assets/images/imported/![](/assets/images/imported/Promessa de Pagamento/24ad19cbadae04c409331d7f29d6a29b.jpg)### 📝 Como cadastrar uma promessa de pagamento
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Promessa de Pagamento/24ad19cbadae04c409331d7f29d6a29b.jpg)### 📝 Como cadastrar uma promessa de pagamento
 
 1. Acesse o Financeiro do cliente
 2. Clique em Promessas de Pagamento
 3. Selecione Cadastrar Promessa de Pagamento
 
   
-/assets/images/imported//assets/images/imported/![](/assets/images/imported/Promessa de Pagamento/3cad9c1acd32585f053f7860d40d73ce.jpg)Selecione o cadastro correto (atenção: escolha o que está com a internet reduzida)  
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Promessa de Pagamento/3cad9c1acd32585f053f7860d40d73ce.jpg)Selecione o cadastro correto (atenção: escolha o que está com a internet reduzida)  
   
 
 
@@ -80,7 +80,7 @@ Marque a opção "Acordo"
 Clique em Salvar/Confirmar
 
   
-/assets/images/imported//assets/images/imported/![](/assets/images/imported/Promessa de Pagamento/dfe9a640260dd1afdf8ee71c5de508b1.jpg)### Após cadastrar a Promessa de Pagamento
+../assets/images/imported/../assets/images/imported/![](../assets/images/imported/Promessa de Pagamento/dfe9a640260dd1afdf8ee71c5de508b1.jpg)### Após cadastrar a Promessa de Pagamento
 
 * A conexão volta em 1 a 5 minutos
 * Se não normalizar, oriente o cliente a reiniciar o roteador
