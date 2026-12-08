@@ -92,6 +92,45 @@ html, body {
   -webkit-overflow-scrolling: touch;
   box-sizing: border-box;
 }
+
+/* Scroll affordance: gradient and arrow buttons */
+.md-header-nav { position: relative; }
+.md-header-nav::after {
+  content: '';
+  position: absolute;
+  right: 56px; /* leave space for right control */
+  top: 0;
+  bottom: 0;
+  width: 48px;
+  pointer-events: none;
+  background: linear-gradient(to left, rgba(63,81,181,1) 0%, rgba(63,81,181,0.0) 80%);
+}
+.sys3-nav-scroll-btn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: rgba(0,0,0,0.18);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  z-index: 140;
+}
+.sys3-nav-scroll-btn svg{ width: 18px; height: 18px; }
+.sys3-nav-scroll-btn.sys3-nav-prev{ left: 8px; }
+.sys3-nav-scroll-btn.sys3-nav-next{ right: 8px; }
+.sys3-nav-scroll-btn.hidden{ display:none !important; }
+
+/* reduce visual weight of gradient on small screens */
+@media (max-width: 760px){
+  .md-header-nav::after{ right:48px; width: 36px; }
+  .sys3-nav-scroll-btn { width:32px; height:32px; }
+}
 .md-header-nav__list {
   display:flex;
   gap:6px;
