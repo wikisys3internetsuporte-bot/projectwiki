@@ -74,5 +74,43 @@ document.addEventListener('DOMContentLoaded', function(){
     }
 
     // Removed hamburger menu: keep navigation as blue strip across top for now
+
+// Navigation scroll controls
+document.addEventListener('DOMContentLoaded', function(){
+  try {
+    var nav = document.querySelector('.md-header-nav');
+    if(!nav) return;
+    // create prev/next buttons
+    var prev = document.createElement('button');
+    prev.className = 'sys3-nav-scroll-btn sys3-nav-prev hidden';
+    prev.setAttribute('aria-label','Scroll menu left');
+    prev.innerHTML = '<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6L9 12L15 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    var next = document.createElement('button');
+    next.className = 'sys3-nav-scroll-btn sys3-nav-next hidden';
+    next.setAttribute('aria-label','Scroll menu right');
+    next.innerHTML = '<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6L15 12L9 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    // attach to header nav
+    nav.appendChild(prev);
+    nav.appendChild(next);
+
+    function updateButtons(){
+      if(nav.scrollWidth > nav.clientWidth + 4){
+        // show controls
+        prev.classList.remove('hidden'); next.classList.remove('hidden');
+        prev.disabled = nav.scrollLeft <= 0;
+        next.disabled = nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 1;
+      } else {
+        prev.classList.add('hidden'); next.classList.add('hidden');
+      }
+    }
+    // scroll handlers
+    prev.addEventListener('click', function(){ nav.scrollBy({left:-200, behavior:'smooth'}); setTimeout(updateButtons,300); });
+    next.addEventListener('click', function(){ nav.scrollBy({left:200, behavior:'smooth'}); setTimeout(updateButtons,300); });
+    nav.addEventListener('scroll', updateButtons);
+    window.addEventListener('resize', updateButtons);
+    // init
+    updateButtons();
+  } catch(e){ console.warn('nav scroll init failed', e); }
+});
   }catch(e){console.warn('ui-fixes error', e)}
 });
